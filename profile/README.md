@@ -43,7 +43,7 @@ A Tunica é uma empresa de tecnologia criada para transformar ideias em código 
 
 **🌐 Conecte-se com a gente**
 
-[🌍 Site Oficial](https://tunicatech.com.br) • [📖 Sobre nós](https://tunicatech.com.br/sobre.html) • [📸 Instagram](https://www.instagram.com/tunica.tech/) • [𝕏 X (Twitter)](https://x.com/tunicatech) • [✉️ Contato](mailto:contact.tunicatech@gmail.com)
+[🌍 Site Oficial](https://tunicatech.com.br) • [📖 Sobre nós](https://tunicatech.com.br/sobre.html) • [📸 Instagram](https://www.instagram.com/tunica.tech/) • [𝕏 X (Twitter)](https://x.com/tunicatech) • [✉️ Contato](mailto:contact@tunicatech.com.br)
 
 <br />
 
